@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriYield Pro - Agricultural Productivity System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landingPage" class="page active">
+        <header class="hero-header">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <i class="fas fa-seedling"></i>
+                    <span>AgriYield Pro</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                    <button class="btn-primary" onclick="showLogin()">Sign In</button>
+                </div>
+            </nav>
+            
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Revolutionize Your Farming with Smart Technology</h1>
+                    <p>Comprehensive agricultural productivity system designed specifically for Nigerian farmers. Get real-time data, calculate fertilizer needs, measure land areas, and manage your farm finances all in one place.</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary btn-large" onclick="showSignup()">
+                            <i class="fas fa-rocket"></i>
+                            Get Started Free
+                        </button>
+                        <button class="btn-secondary btn-large" onclick="showLogin()">
+                            <i class="fas fa-sign-in-alt"></i>
+                            Sign In
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <i class="fas fa-tractor"></i>
+                </div>
+            </div>
+        </header>
+
+        <section id="features" class="features-section">
+            <div class="container">
+                <h2>Powerful Features for Modern Farming</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Smart Fertilizer Calculator</h3>
+                        <p>Calculate optimal fertilizer requirements based on crop type, soil conditions, and farm size with Nigerian-specific data.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <h3>GPS Land Measurement</h3>
+                        <p>Accurately measure your farm land using GPS technology and get detailed area calculations.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <h3>Real-time Agricultural News</h3>
+                        <p>Stay updated with the latest agricultural news, market prices, and weather information for Nigeria.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Farm Bookkeeping</h3>
+                        <p>Track expenses, income, and manage your farm finances with comprehensive accounting tools.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Yield Analytics</h3>
+                        <p>Monitor crop performance and get insights to improve your farming productivity.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Mobile Friendly</h3>
+                        <p>Access all features on any device, anywhere, anytime with our responsive design.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Login Page -->
+    <div id="loginPage" class="page">
+        <div class="auth-container">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <div class="auth-logo">
+                        <i class="fas fa-seedling"></i>
+                        <h2>AgriYield Pro</h2>
+                    </div>
+                    <h3>Welcome Back</h3>
+                    <p>Sign in to your agricultural dashboard</p>
+                </div>
+                
+                <form id="loginForm" class="auth-form">
+                    <div class="form-group">
+                        <label for="loginEmail">Email Address</label>
+                        <input type="email" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" required>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Sign In
+                    </button>
+                </form>
+                
+                <div class="auth-footer">
+                    <p>Don't have an account? <a href="#" onclick="showSignup()">Sign up here</a></p>
+                    <button class="btn-link" onclick="showLanding()">
+                        <i class="fas fa-arrow-left"></i>
+                        Back to Home
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Page -->
+    <div id="signupPage" class="page">
+        <div class="auth-container">
+            <div class="auth-card">
+                <div class="auth-header">
+                    <div class="auth-logo">
+                        <i class="fas fa-seedling"></i>
+                        <h2>AgriYield Pro</h2>
+                    </div>
+                    <h3>Create Account</h3>
+                    <p>Join thousands of Nigerian farmers</p>
+                </div>
+                
+                <form id="signupForm" class="auth-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">First Name</label>
+                            <input type="text" id="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name</label>
+                            <input type="text" id="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupEmail">Email Address</label>
+                        <input type="email" id="signupEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phoneNumber">Phone Number</label>
+                        <input type="tel" id="phoneNumber" placeholder="+234 XXX XXX XXXX" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="farmLocation">Farm Location (State)</label>
+                        <select id="farmLocation" required>
+                            <option value="">Select your state</option>
+                            <option value="Abia">Abia</option>
+                            <option value="Adamawa">Adamawa</option>
+                            <option value="Akwa Ibom">Akwa Ibom</option>
+                            <option value="Anambra">Anambra</option>
+                            <option value="Bauchi">Bauchi</option>
+                            <option value="Bayelsa">Bayelsa</Bayelsa>
+                            <option value="Benue">Benue</Benue>
+                            <option value="Borno">Borno</Borno>
+                            <option value="Cross River">Cross River</Cross River>
+                            <option value="Delta">Delta</Delta>
+                            <option value="Ebonyi">Ebonyi</Ebonyi>
+                            <option value="Edo">Edo</Edo>
+                            <option value="Ekiti">Ekiti</Ekiti>
+                            <option value="Enugu">Enugu</Enugu>
+                            <option value="FCT">FCT</FCT>
+                            <option value="Gombe">Gombe</Gombe>
+                            <option value="Imo">Imo</Imo>
+                            <option value="Jigawa">Jigawa</Jigawa>
+                            <option value="Kaduna">Kaduna</Kaduna>
+                            <option value="Kano">Kano</Kano>
+                            <option value="Katsina">Katsina</Katsina>
+                            <option value="Kebbi">Kebbi</Kebbi>
+                            <option value="Kogi">Kogi</Kogi>
+                            <option value="Kwara">Kwara</Kwara>
+                            <option value="Lagos">Lagos</Lagos>
+                            <option value="Nasarawa">Nasarawa</Nasarawa>
+                            <option value="Niger">Niger</Niger>
+                            <option value="Ogun">Ogun</Ogun>
+                            <option value="Ondo">Ondo</Ondo>
+                            <option value="Osun">Osun</Osun>
+                            <option value="Oyo">Oyo</Oyo>
+                            <option value="Plateau">Plateau</Plateau>
+                            <option value="Rivers">Rivers</Rivers>
+                            <option value="Sokoto">Sokoto</Sokoto>
+                            <option value="Taraba">Taraba</Taraba>
+                            <option value="Yobe">Yobe</Yobe>
+                            <option value="Zamfara">Zamfara</Zamfara>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPassword">Password</label>
+                        <input type="password" id="signupPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" required>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="agreeTerms" required>
+                            <span>I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn-primary btn-full">
+                        <i class="fas fa-user-plus"></i>
+                        Create Account
+                    </button>
+                </form>
+                
+                <div class="auth-footer">
+                    <p>Already have an account? <a href="#" onclick="showLogin()">Sign in here</a></p>
+                    <button class="btn-link" onclick="showLanding()">
+                        <i class="fas fa-arrow-left"></i>
+                        Back to Home
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Page -->
+    <div id="dashboardPage" class="page">
+        <div class="dashboard-layout">
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <i class="fas fa-seedling"></i>
+                    <span>AgriYield Pro</span>
+                </div>
+                <nav class="sidebar-nav">
+                    <a href="#" class="nav-item" onclick="showModule('fertilizer')">
+                        <i class="fas fa-calculator"></i>
+                        <span>Fertilizer Calculator</span>
+                    </a>
+                    <a href="#" class="nav-item" onclick="showModule('gps')">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <span>Land Measurement</span>
+                    </a>
+                    <a href="#" class="nav-item" onclick="showModule('rotation')">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>Crop Rotation Planner</span>
+                    </a>
+                    <a href="#" class="nav-item" onclick="showModule('news')">
+                        <i class="fas fa-newspaper"></i>
+                        <span>Agricultural News</span>
+                    </a>
+                    <a href="#" class="nav-item" onclick="showModule('bookkeeping')">
+                        <i class="fas fa-book"></i>
+                        <span>Farm Bookkeeping</span>
+                    </a>
+                    <a href="#" class="nav-item" onclick="showModule('profile')">
+                        <i class="fas fa-user"></i>
+                        <span>Profile</span>
+                    </a>
+                    <a href="#" class="nav-item" onclick="showModule('history')">
+                        <i class="fas fa-history"></i>
+                        <span>History</span>
+                    </a>
+                </nav>
+                <div class="sidebar-footer">
+                    <button class="btn-secondary btn-full" onclick="logout()">
+                        <i class="fas fa-sign-out-alt"></i>
+                        Sign Out
+                    </button>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <header class="dashboard-header">
+                    <h1 id="sectionTitle">Dashboard</h1>
+                    <div class="user-info">
+                        <span id="userGreeting">Welcome back!</span>
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                </header>
+
+                <div class="content-area">
+                    <!-- Dashboard Welcome Section -->
+                    <div id="welcomeSection" class="section active">
+                        <div class="welcome-content">
+                            <div class="welcome-header">
+                                <h2>Welcome to Your Agricultural Dashboard</h2>
+                                <p>Manage your farm operations efficiently with our comprehensive tools</p>
+                            </div>
+                            
+                            <div class="quick-stats">
+                                <div class="stat-card">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-calculator"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3 id="calculationsCount">0</h3>
+                                        <p>Fertilizer Calculations</p>
+                                    </div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-map"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3 id="measurementsCount">0</h3>
+                                        <p>Land Measurements</p>
+                                    </div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-seedling"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3 id="totalFarmSize">0</h3>
+                                        <p>Total Farm Size (Ha)</p>
+                                    </div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-money-bill-wave"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3 id="totalExpenses">₦0</h3>
+                                        <p>Total Expenses</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="quick-actions">
+                                <h3>Quick Actions</h3>
+                                <div class="actions-grid">
+                                    <button class="action-card" onclick="showModule('fertilizer')">
+                                        <i class="fas fa-calculator"></i>
+                                        <span>Calculate Fertilizer</span>
+                                    </button>
+                                    <button class="action-card" onclick="showModule('gps')">
+                                        <i class="fas fa-map-marked-alt"></i>
+                                        <span>Measure Land</span>
+                                    </button>
+                                    <button class="action-card" onclick="showModule('rotation')">
+                                        <i class="fas fa-sync-alt"></i>
+                                        <span>Plan Rotation</span>
+                                    </button>
+                                    <button class="action-card" onclick="showModule('news')">
+                                        <i class="fas fa-newspaper"></i>
+                                        <span>Read News</span>
+                                    </button>
+                                    <button class="action-card" onclick="showModule('bookkeeping')">
+                                        <i class="fas fa-book"></i>
+                                        <span>Manage Finances</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Fertilizer Calculator Module -->
+    <div id="fertilizerModule" class="module-page">
+        <div class="calculator-container">
+            <div class="calculator-header">
+                <h2>Fertilizer Calculator</h2>
+                <p>Calculate the optimal fertilizer requirements for your crops based on farm size and crop type</p>
+            </div>
+
+            <div class="calculator-form-container">
+                <form id="fertilizerForm" class="calculator-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cropType">Crop Type</label>
+                            <select id="cropType" required>
+                                <option value="">Select crop type</option>
+                                <option value="maize">Maize (Corn)</option>
+                                <option value="rice">Rice</option>
+                                <option value="yam">Yam</option>
+                                <option value="cassava">Cassava</option>
+                                <option value="beans">Beans</option>
+                                <option value="millet">Millet</option>
+                                <option value="sorghum">Sorghum</option>
+                                <option value="plantain">Plantain</option>
+                                <option value="cocoa">Cocoa</option>
+                                <option value="palm">Oil Palm</option>
+                                <option value="tomato">Tomato</option>
+                                <option value="pepper">Pepper</option>
+                                <option value="okra">Okra</option>
+                                <option value="cucumber">Cucumber</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="farmSize">Farm Size</label>
+                            <input type="number" id="farmSize" step="0.1" min="0.1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="sizeUnit">Unit</label>
+                            <select id="sizeUnit" required>
+                                <option value="hectares">Hectares</option>
+                                <option value="acres">Acres</option>
+                                <option value="plots">Plots (Nigerian)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="soilType">Soil Type</label>
+                            <select id="soilType" required>
+                                <option value="">Select soil type</option>
+                                <option value="sandy">Sandy Soil</option>
+                                <option value="clay">Clay Soil</option>
+                                <option value="loamy">Loamy Soil</option>
+                                <option value="laterite">Laterite Soil</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="season">Growing Season</label>
+                            <select id="season" required>
+                                <option value="">Select season</option>
+                                <option value="dry">Dry Season</option>
+                                <option value="wet">Wet Season</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="previousCrop">Previous Crop</label>
+                            <select id="previousCrop">
+                                <option value="none">None/First Planting</option>
+                                <option value="legume">Legume (Beans, Groundnut)</option>
+                                <option value="cereal">Cereal (Maize, Rice)</option>
+                                <option value="root">Root Crop (Yam, Cassava)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-large">Calculate Fertilizer Requirements</button>
+                </form>
+            </div>
+
+            <div id="calculatorResults" class="calculator-results" style="display: none;">
+                <h3>Fertilizer Recommendations</h3>
+                
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="result-header">
+                            <i class="fas fa-seedling"></i>
+                            <h4>NPK Fertilizer</h4>
+                        </div>
+                        <div class="result-content">
+                            <div class="fertilizer-amount">
+                                <span id="npkAmount">0</span> kg
+                            </div>
+                            <p>Recommended NPK ratio: <span id="npkRatio">15-15-15</span></p>
+                            <p>Application: <span id="npkApplication">Split into 2-3 applications</span></p>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-header">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Organic Fertilizer</h4>
+                        </div>
+                        <div class="result-content">
+                            <div class="fertilizer-amount">
+                                <span id="organicAmount">0</span> kg
+                            </div>
+                            <p>Type: <span id="organicType">Compost/Manure</span></p>
+                            <p>Application: <span id="organicApplication">Apply 2-3 weeks before planting</span></p>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-header">
+                            <i class="fas fa-tint"></i>
+                            <h4>Micronutrients</h4>
+                        </div>
+                        <div class="result-content">
+                            <div class="fertilizer-amount">
+                                <span id="microAmount">0</span> kg
+                            </div>
+                            <p>Type: <span id="microType">Zinc, Boron, Iron</span></p>
+                            <p>Application: <span id="microApplication">Foliar spray or soil application</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cost-estimate">
+                    <h4>Cost Estimate (₦)</h4>
+                    <div class="cost-breakdown">
+                        <div class="cost-item">
+                            <span>NPK Fertilizer:</span>
+                            <span id="npkCost">₦0</span>
+                        </div>
+                        <div class="cost-item">
+                            <span>Organic Fertilizer:</span>
+                            <span id="organicCost">₦0</span>
+                        </div>
+                        <div class="cost-item">
+                            <span>Micronutrients:</span>
+                            <span id="microCost">₦0</span>
+                        </div>
+                        <div class="cost-total">
+                            <span>Total Estimated Cost:</span>
+                            <span id="totalCost">₦0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="application-schedule">
+                    <h4>Application Schedule</h4>
+                    <div id="scheduleList" class="schedule-list">
+                        <!-- Schedule items will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button class="btn-primary" onclick="saveCalculation()">
+                        <i class="fas fa-save"></i>
+                        Save Calculation
+                    </button>
+                    <button class="btn-secondary" onclick="printResults()">
+                        <i class="fas fa-print"></i>
+                        Print Results
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GPS Land Measurement Module -->
+    <div id="gpsModule" class="module-page">
+        <div class="gps-container">
+            <div class="gps-header">
+                <h2>GPS Land Measurement</h2>
+                <p>Use GPS technology to accurately measure your farm land area and calculate agricultural parameters</p>
+            </div>
+
+            <div class="measurement-tools">
+                <div class="tool-card">
+                    <div class="tool-header">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>GPS Coordinates</h3>
+                    </div>
+                    <div class="coordinates-display">
+                        <div class="coordinate-item">
+                            <label>Latitude:</label>
+                            <span id="currentLatitude">--</span>
+                        </div>
+                        <div class="coordinate-item">
+                            <label>Longitude:</label>
+                            <span id="currentLongitude">--</span>
+                        </div>
+                        <div class="coordinate-item">
+                            <label>Accuracy:</label>
+                            <span id="gpsAccuracy">--</span>
+                        </div>
+                    </div>
+                    <button class="btn-primary" onclick="getCurrentLocation()">
+                        <i class="fas fa-crosshairs"></i>
+                        Get Current Location
+                    </button>
+                </div>
+
+                <div class="tool-card">
+                    <div class="tool-header">
+                        <i class="fas fa-draw-polygon"></i>
+                        <h3>Area Measurement</h3>
+                    </div>
+                    <div class="measurement-controls">
+                        <button class="btn-primary" onclick="startMeasurement()">
+                            <i class="fas fa-play"></i>
+                            Start Measurement
+                        </button>
+                        <button class="btn-secondary" onclick="addPoint()" disabled id="addPointBtn">
+                            <i class="fas fa-plus"></i>
+                            Add Point
+                        </button>
+                        <button class="btn-secondary" onclick="finishMeasurement()" disabled id="finishBtn">
+                            <i class="fas fa-check"></i>
+                            Finish
+                        </button>
+                        <button class="btn-secondary" onclick="clearMeasurement()">
+                            <i class="fas fa-trash"></i>
+                            Clear
+                        </button>
+                    </div>
+                    <div class="measurement-status">
+                        <p id="measurementStatus">Ready to start measurement</p>
+                        <p id="pointCount">Points: 0</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <div id="farmMap" class="farm-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map"></i>
+                        <p>Interactive map will appear here</p>
+                        <p class="map-note">Click "Get Current Location" to initialize the map</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="measurementResults" class="measurement-results" style="display: none;">
+                <h3>Measurement Results</h3>
+                
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="result-header">
+                            <i class="fas fa-ruler-combined"></i>
+                            <h4>Area</h4>
+                        </div>
+                        <div class="result-content">
+                            <div class="measurement-value">
+                                <span id="areaHectares">0</span> Ha
+                            </div>
+                            <p>Acres: <span id="areaAcres">0</span></p>
+                            <p>Square Meters: <span id="areaSqMeters">0</span></p>
+                            <p>Nigerian Plots: <span id="areaPlots">0</span></p>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-header">
+                            <i class="fas fa-route"></i>
+                            <h4>Perimeter</h4>
+                        </div>
+                        <div class="result-content">
+                            <div class="measurement-value">
+                                <span id="perimeterMeters">0</span> m
+                            </div>
+                            <p>Kilometers: <span id="perimeterKm">0</span></p>
+                            <p>Feet: <span id="perimeterFeet">0</span></p>
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <div class="result-header">
+                            <i class="fas fa-info-circle"></i>
+                            <h4>Details</h4>
+                        </div>
+                        <div class="result-content">
+                            <p>Points Recorded: <span id="totalPoints">0</span></p>
+                            <p>Measurement Date: <span id="measurementDate">--</span></p>
+                            <p>GPS Accuracy: <span id="measurementAccuracy">--</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="coordinates-list">
+                    <h4>Recorded Coordinates</h4>
+                    <div id="coordinatesList" class="coordinates-table">
+                        <!-- Coordinates will be populated here -->
+                    </div>
+                </div>
+
+                <div class="agricultural-estimates">
+                    <h4>Agricultural Estimates</h4>
+                    <div class="estimates-grid">
+                        <div class="estimate-item">
+                            <label>Seed Requirement (Maize):</label>
+                            <span id="seedEstimate">-- kg</span>
+                        </div>
+                        <div class="estimate-item">
+                            <label>Expected Yield (Maize):</label>
+                            <span id="yieldEstimate">-- tons</span>
+                        </div>
+                        <div class="estimate-item">
+                            <label>Labor Days Required:</label>
+                            <span id="laborEstimate">-- days</span>
+                        </div>
+                        <div class="estimate-item">
+                            <label>Irrigation Coverage:</label>
+                            <span id="irrigationEstimate">-- sprinklers</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button class="btn-primary" onclick="saveMeasurement()">
+                        <i class="fas fa-save"></i>
+                        Save Measurement
+                    </button>
+                    <button class="btn-secondary" onclick="exportMeasurement()">
+                        <i class="fas fa-download"></i>
+                        Export Data
+                    </button>
+                    <button class="btn-secondary" onclick="printMeasurement()">
+                        <i class="fas fa-print"></i>
+                        Print Results
+                    </button>
+                </div>
+            </div>
+
+            <div class="measurement-history">
+                <h3>Recent Measurements</h3>
+                <div id="measurementHistoryList" class="history-list">
+                    <p class="no-measurements">No measurements recorded yet</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Agricultural News Module -->
+    <div id="newsModule" class="module-page">
+        <div class="module-container">
+            <div class="module-header">
+                <button class="back-btn" onclick="showDashboard()">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Dashboard
+                </button>
+                <h1>Agricultural News & Information</h1>
+                <p>Stay updated with the latest agricultural news, market prices, and weather information for Nigeria</p>
+            </div>
+
+            <div class="news-content">
+                <div class="news-tabs">
+                    <button class="news-tab active" data-tab="news">Latest News</button>
+                    <button class="news-tab" data-tab="market">Market Prices</button>
+                    <button class="news-tab" data-tab="weather">Weather Updates</button>
+                    <button class="news-tab" data-tab="tips">Farming Tips</button>
+                </div>
+
+                <div class="news-tab-content">
+                    <!-- Latest News Tab -->
+                    <div id="newsTab" class="news-section active">
+                        <div class="news-grid" id="newsGrid">
+                            <!-- News articles will be populated here -->
+                        </div>
+                    </div>
+
+                    <!-- Market Prices Tab -->
+                    <div id="marketTab" class="news-section">
+                        <div class="market-overview">
+                            <h3>Current Market Prices (₦/kg)</h3>
+                            <div class="price-grid" id="priceGrid">
+                                <!-- Market prices will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Weather Updates Tab -->
+                    <div id="weatherTab" class="news-section">
+                        <div class="weather-overview">
+                            <h3>Weather Information</h3>
+                            <div class="weather-grid" id="weatherGrid">
+                                <!-- Weather information will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Farming Tips Tab -->
+                    <div id="tipsTab" class="news-section">
+                        <div class="tips-overview">
+                            <h3>Farming Tips & Best Practices</h3>
+                            <div class="tips-grid" id="tipsGrid">
+                                <!-- Farming tips will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Farm Bookkeeping Module -->
+    <div id="bookkeepingModule" class="module-page">
+        <div class="module-container">
+            <div class="module-header">
+                <button class="back-btn" onclick="showDashboard()">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Dashboard
+                </button>
+                <h1>Farm Bookkeeping & Accounting</h1>
+                <p>Track your farm expenses, income, and manage your agricultural finances</p>
+            </div>
+
+            <div class="bookkeeping-content">
+                <div class="financial-summary">
+                    <div class="summary-cards">
+                        <div class="summary-card income">
+                            <div class="card-icon">
+                                <i class="fas fa-arrow-up"></i>
+                            </div>
+                            <div class="card-info">
+                                <h3 id="totalIncome">₦0</h3>
+                                <p>Total Income</p>
+                            </div>
+                        </div>
+                        <div class="summary-card expense">
+                            <div class="card-icon">
+                                <i class="fas fa-arrow-down"></i>
+                            </div>
+                            <div class="card-info">
+                                <h3 id="totalExpense">₦0</h3>
+                                <p>Total Expenses</p>
+                            </div>
+                        </div>
+                        <div class="summary-card profit">
+                            <div class="card-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div class="card-info">
+                                <h3 id="netProfit">₦0</h3>
+                                <p>Net Profit</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bookkeeping-tabs">
+                    <button class="bookkeeping-tab active" data-tab="transactions">Transactions</button>
+                    <button class="bookkeeping-tab" data-tab="income">Income</button>
+                    <button class="bookkeeping-tab" data-tab="expenses">Expenses</button>
+                    <button class="bookkeeping-tab" data-tab="reports">Reports</button>
+                </div>
+
+                <div class="bookkeeping-tab-content">
+                    <!-- Transactions Tab -->
+                    <div id="transactionsTab" class="bookkeeping-section active">
+                        <div class="section-header">
+                            <h3>Recent Transactions</h3>
+                            <button class="btn-primary" onclick="showAddTransaction()">
+                                <i class="fas fa-plus"></i>
+                                Add Transaction
+                            </button>
+                        </div>
+                        <div class="transactions-table">
+                            <table id="transactionsTable">
+                                <thead>
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Description</th>
+                                        <th>Category</th>
+                                        <th>Type</th>
+                                        <th>Amount (₦)</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="transactionsBody">
+                                    <!-- Transactions will be populated here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Income Tab -->
+                    <div id="incomeTab" class="bookkeeping-section">
+                        <div class="section-header">
+                            <h3>Income Records</h3>
+                            <button class="btn-primary" onclick="showAddIncome()">
+                                <i class="fas fa-plus"></i>
+                                Add Income
+                            </button>
+                        </div>
+                        <div class="income-categories">
+                            <div class="category-card">
+                                <h4>Crop Sales</h4>
+                                <p class="amount" id="cropSalesAmount">₦0</p>
+                            </div>
+                            <div class="category-card">
+                                <h4>Livestock Sales</h4>
+                                <p class="amount" id="livestockSalesAmount">₦0</p>
+                            </div>
+                            <div class="category-card">
+                                <h4>Other Income</h4>
+                                <p class="amount" id="otherIncomeAmount">₦0</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Expenses Tab -->
+                    <div id="expensesTab" class="bookkeeping-section">
+                        <div class="section-header">
+                            <h3>Expense Records</h3>
+                            <button class="btn-primary" onclick="showAddExpense()">
+                                <i class="fas fa-plus"></i>
+                                Add Expense
+                            </button>
+                        </div>
+                        <div class="expense-categories">
+                            <div class="category-card">
+                                <h4>Seeds & Planting</h4>
+                                <p class="amount" id="seedsExpenseAmount">₦0</p>
+                            </div>
+                            <div class="category-card">
+                                <h4>Fertilizers</h4>
+                                <p class="amount" id="fertilizersExpenseAmount">₦0</p>
+                            </div>
+                            <div class="category-card">
+                                <h4>Labor</h4>
+                                <p class="amount" id="laborExpenseAmount">₦0</p>
+                            </div>
+                            <div class="category-card">
+                                <h4>Equipment</h4>
+                                <p class="amount" id="equipmentExpenseAmount">₦0</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Reports Tab -->
+                    <div id="reportsTab" class="bookkeeping-section">
+                        <div class="section-header">
+                            <h3>Financial Reports</h3>
+                            <div class="report-controls">
+                                <select id="reportPeriod">
+                                    <option value="month">This Month</option>
+                                    <option value="quarter">This Quarter</option>
+                                    <option value="year">This Year</option>
+                                </select>
+                                <button class="btn-secondary" onclick="generateReport()">
+                                    <i class="fas fa-chart-bar"></i>
+                                    Generate Report
+                                </button>
+                            </div>
+                        </div>
+                        <div class="report-content" id="reportContent">
+                            <!-- Reports will be generated here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Module -->
+    <div id="profileModule" class="module-page">
+        <div class="profile-container">
+            <div class="profile-header">
+                <h2>User Profile</h2>
+                <p>Manage your account information and farming preferences</p>
+            </div>
+
+            <div class="profile-content">
+                <div class="profile-sidebar">
+                    <div class="profile-avatar-section">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 id="profileUserName">John Farmer</h3>
+                        <p id="profileUserEmail">john@example.com</p>
+                        <p class="member-since">Member since <span id="memberSince">2024</span></p>
+                    </div>
+
+                    <div class="profile-stats">
+                        <h4>Your Statistics</h4>
+                        <div class="profile-stat-item">
+                            <i class="fas fa-calculator"></i>
+                            <div>
+                                <span class="stat-number" id="profileCalculations">0</span>
+                                <span class="stat-label">Calculations</span>
+                            </div>
+                        </div>
+                        <div class="profile-stat-item">
+                            <i class="fas fa-map"></i>
+                            <div>
+                                <span class="stat-number" id="profileMeasurements">0</span>
+                                <span class="stat-label">Measurements</span>
+                            </div>
+                        </div>
+                        <div class="profile-stat-item">
+                            <i class="fas fa-seedling"></i>
+                            <div>
+                                <span class="stat-number" id="profileFarmSize">0</span>
+                                <span class="stat-label">Total Farm Size (Ha)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-main">
+                    <div class="profile-tabs">
+                        <button class="profile-tab active" data-tab="personal">Personal Information</button>
+                        <button class="profile-tab" data-tab="farming">Farming Details</button>
+                        <button class="profile-tab" data-tab="preferences">Preferences</button>
+                        <button class="profile-tab" data-tab="security">Security</button>
+                    </div>
+
+                    <div class="profile-tab-content">
+                        <!-- Personal Information Tab -->
+                        <div id="personalTab" class="tab-content active">
+                            <div class="profile-section">
+                                <h4>Personal Information</h4>
+                                <form id="personalInfoForm" class="profile-form">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="editFirstName">First Name</label>
+                                            <input type="text" id="editFirstName" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="editLastName">Last Name</label>
+                                            <input type="text" id="editLastName" required>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="editEmail">Email Address</label>
+                                        <input type="email" id="editEmail" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="editPhone">Phone Number</label>
+                                        <input type="tel" id="editPhone" placeholder="+234 XXX XXX XXXX">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="editLocation">Farm Location (State)</label>
+                                        <select id="editLocation" required>
+                                            <option value="">Select your state</option>
+                                            <option value="Abia">Abia</option>
+                                            <option value="Adamawa">Adamawa</option>
+                                            <option value="Akwa Ibom">Akwa Ibom</option>
+                                            <option value="Anambra">Anambra</option>
+                                            <option value="Bauchi">Bauchi</option>
+                                            <option value="Bayelsa">Bayelsa</Bayelsa>
+                                            <option value="Benue">Benue</Benue>
+                                            <option value="Borno">Borno</Borno>
+                                            <option value="Cross River">Cross River</Cross River>
+                                            <option value="Delta">Delta</Delta>
+                                            <option value="Ebonyi">Ebonyi</Ebonyi>
+                                            <option value="Edo">Edo</Edo>
+                                            <option value="Ekiti">Ekiti</Ekiti>
+                                            <option value="Enugu">Enugu</Enugu>
+                                            <option value="FCT">FCT</FCT>
+                                            <option value="Gombe">Gombe</Gombe>
+                                            <option value="Imo">Imo</Imo>
+                                            <option value="Jigawa">Jigawa</Jigawa>
+                                            <option value="Kaduna">Kaduna</Kaduna>
+                                            <option value="Kano">Kano</Kano>
+                                            <option value="Katsina">Katsina</Katsina>
+                                            <option value="Kebbi">Kebbi</Kebbi>
+                                            <option value="Kogi">Kogi</Kogi>
+                                            <option value="Kwara">Kwara</Kwara>
+                                            <option value="Lagos">Lagos</Lagos>
+                                            <option value="Nasarawa">Nasarawa</Nasarawa>
+                                            <option value="Niger">Niger</Niger>
+                                            <option value="Ogun">Ogun</Ogun>
+                                            <option value="Ondo">Ondo</Ondo>
+                                            <option value="Osun">Osun</Osun>
+                                            <option value="Oyo">Oyo</Oyo>
+                                            <option value="Plateau">Plateau</Plateau>
+                                            <option value="Rivers">Rivers</Rivers>
+                                            <option value="Sokoto">Sokoto</Sokoto>
+                                            <option value="Taraba">Taraba</Taraba>
+                                            <option value="Yobe">Yobe</Yobe>
+                                            <option value="Zamfara">Zamfara</Zamfara>
+                                        </select>
+                                    </div>
+                                    <button type="submit" class="btn-primary">Update Information</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Farming Details Tab -->
+                        <div id="farmingTab" class="tab-content">
+                            <div class="profile-section">
+                                <h4>Farming Details</h4>
+                                <form id="farmingDetailsForm" class="profile-form">
+                                    <div class="form-group">
+                                        <label for="farmingExperience">Years of Farming Experience</label>
+                                        <select id="farmingExperience">
+                                            <option value="">Select experience level</option>
+                                            <option value="0-2">0-2 years (Beginner)</option>
+                                            <option value="3-5">3-5 years (Intermediate)</option>
+                                            <option value="6-10">6-10 years (Experienced)</option>
+                                            <option value="10+">10+ years (Expert)</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="primaryCrops">Primary Crops (Select multiple)</label>
+                                        <div class="checkbox-group">
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" value="maize"> Maize
+                                            </label>
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" value="rice"> Rice
+                                            </label>
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" value="yam"> Yam
+                                            </label>
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" value="cassava"> Cassava
+                                            </label>
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" value="beans"> Beans
+                                            </label>
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" value="plantain"> Plantain
+                                            </label>
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" value="cocoa"> Cocoa
+                                            </label>
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" value="vegetables"> Vegetables
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="farmingType">Farming Type</label>
+                                        <select id="farmingType">
+                                            <option value="">Select farming type</option>
+                                            <option value="subsistence">Subsistence Farming</option>
+                                            <option value="commercial">Commercial Farming</option>
+                                            <option value="mixed">Mixed Farming</option>
+                                            <option value="organic">Organic Farming</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="totalLandSize">Total Land Size</label>
+                                        <div class="input-group">
+                                            <input type="number" id="totalLandSize" step="0.1" min="0">
+                                            <select id="landSizeUnit">
+                                                <option value="hectares">Hectares</option>
+                                                <option value="acres">Acres</option>
+                                                <option value="plots">Plots</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn-primary">Update Farming Details</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Preferences Tab -->
+                        <div id="preferencesTab" class="tab-content">
+                            <div class="profile-section">
+                                <h4>Preferences</h4>
+                                <form id="preferencesForm" class="profile-form">
+                                    <div class="form-group">
+                                        <label for="preferredLanguage">Preferred Language</label>
+                                        <select id="preferredLanguage">
+                                            <option value="english">English</option>
+                                            <option value="hausa">Hausa</option>
+                                            <option value="yoruba">Yoruba</option>
+                                            <option value="igbo">Igbo</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="preferredUnits">Preferred Units</label>
+                                        <select id="preferredUnits">
+                                            <option value="metric">Metric (Hectares, Kg)</option>
+                                            <option value="imperial">Imperial (Acres, Pounds)</option>
+                                            <option value="local">Local (Plots, Bags)</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Notifications</label>
+                                        <div class="checkbox-group">
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" id="emailNotifications" checked> Email Notifications
+                                            </label>
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" id="marketUpdates" checked> Market Price Updates
+                                            </label>
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" id="weatherAlerts" checked> Weather Alerts
+                                            </label>
+                                            <label class="checkbox-item">
+                                                <input type="checkbox" id="farmingTips" checked> Farming Tips
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn-primary">Update Preferences</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Security Tab -->
+                        <div id="securityTab" class="tab-content">
+                            <div class="profile-section">
+                                <h4>Change Password</h4>
+                                <form id="passwordChangeForm" class="profile-form">
+                                    <div class="form-group">
+                                        <label for="currentPassword">Current Password</label>
+                                        <input type="password" id="currentPassword" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="newPassword">New Password</label>
+                                        <input type="password" id="newPassword" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="confirmNewPassword">Confirm New Password</label>
+                                        <input type="password" id="confirmNewPassword" required>
+                                    </div>
+                                    <button type="submit" class="btn-primary">Change Password</button>
+                                </form>
+                            </div>
+
+                            <div class="profile-section">
+                                <h4>Account Actions</h4>
+                                <div class="account-actions">
+                                    <button class="btn-secondary" onclick="exportUserData()">
+                                        <i class="fas fa-download"></i>
+                                        Export My Data
+                                    </button>
+                                    <button class="btn-danger" onclick="deleteAccount()">
+                                        <i class="fas fa-trash"></i>
+                                        Delete Account
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- History Module -->
+    <div id="historyModule" class="module-page">
+        <div class="history-container">
+            <div class="history-header">
+                <h2>Activity History</h2>
+                <p>Track all your farming activities and calculations</p>
+            </div>
+
+            <div class="history-filters">
+                <div class="filter-group">
+                    <label for="historyFilter">Filter by Activity Type:</label>
+                    <select id="historyFilter">
+                        <option value="all">All Activities</option>
+                        <option value="calculations">Fertilizer Calculations</option>
+                        <option value="measurements">Land Measurements</option>
+                        <option value="system">System Activities</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="dateRange">Date Range:</label>
+                    <select id="dateRange">
+                        <option value="all">All Time</option>
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                        <option value="year">This Year</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="history-content">
+                <div id="historyList" class="history-list">
+                    <!-- History items will be populated here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Crop Rotation Planner Module -->
+    <div id="rotationModule" class="module-page">
+        <div class="module-container">
+            <div class="module-header">
+                <button class="back-btn" onclick="showDashboard()">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Dashboard
+                </button>
+                <h1>Crop Rotation Planner</h1>
+                <p>Plan sustainable crop rotations to improve soil health, reduce pests, and maximize yields</p>
+            </div>
+
+            <div class="rotation-content">
+                <!-- Field Management Section -->
+                <div class="rotation-section">
+                    <div class="section-header">
+                        <h2>Field Management</h2>
+                        <p>Add and manage your farm fields for rotation planning</p>
+                    </div>
+                    
+                    <div class="field-form-container">
+                        <form id="fieldForm" class="field-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="fieldName">Field Name</label>
+                                    <input type="text" id="fieldName" placeholder="e.g., North Field, Plot A" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="fieldSize">Field Size</label>
+                                    <div class="input-group">
+                                        <input type="number" id="fieldSize" step="0.01" placeholder="0.00" required>
+                                        <select id="fieldSizeUnit">
+                                            <option value="hectares">Hectares</option>
+                                            <option value="acres">Acres</option>
+                                            <option value="plots">Plots</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="soilType">Soil Type</label>
+                                    <select id="soilType" required>
+                                        <option value="">Select soil type</option>
+                                        <option value="sandy">Sandy Soil</option>
+                                        <option value="clay">Clay Soil</option>
+                                        <option value="loamy">Loamy Soil</option>
+                                        <option value="laterite">Laterite Soil</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="currentCrop">Current/Last Crop</label>
+                                    <select id="currentCrop">
+                                        <option value="">Select crop</option>
+                                        <option value="none">Fallow/No crop</option>
+                                        <option value="maize">Maize</option>
+                                        <option value="rice">Rice</option>
+                                        <option value="yam">Yam</option>
+                                        <option value="cassava">Cassava</option>
+                                        <option value="beans">Beans</option>
+                                        <option value="millet">Millet</option>
+                                        <option value="sorghum">Sorghum</option>
+                                        <option value="plantain">Plantain</option>
+                                        <option value="cocoa">Cocoa</option>
+                                        <option value="palm">Oil Palm</option>
+                                        <option value="tomato">Tomato</option>
+                                        <option value="pepper">Pepper</option>
+                                        <option value="okra">Okra</option>
+                                        <option value="cucumber">Cucumber</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-primary">
+                                <i class="fas fa-plus"></i>
+                                Add Field
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="fields-list" id="fieldsList">
+                        <!-- Fields will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Rotation Planning Section -->
+                <div class="rotation-section">
+                    <div class="section-header">
+                        <h2>Rotation Planning</h2>
+                        <p>Create rotation plans for your fields</p>
+                    </div>
+
+                    <div class="rotation-planner">
+                        <div class="planner-controls">
+                            <div class="form-group">
+                                <label for="selectedField">Select Field</label>
+                                <select id="selectedField">
+                                    <option value="">Choose a field</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="rotationYears">Rotation Period</label>
+                                <select id="rotationYears">
+                                    <option value="2">2 Years</option>
+                                    <option value="3" selected>3 Years</option>
+                                    <option value="4">4 Years</option>
+                                    <option value="5">5 Years</option>
+                                </select>
+                            </div>
+                            <button class="btn-primary" onclick="generateRotationPlan()">
+                                <i class="fas fa-magic"></i>
+                                Generate Plan
+                            </button>
+                        </div>
+
+                        <div class="rotation-timeline" id="rotationTimeline">
+                            <!-- Rotation timeline will be populated here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recommendations Section -->
+                <div class="rotation-section">
+                    <div class="section-header">
+                        <h2>Rotation Recommendations</h2>
+                        <p>Smart recommendations based on your field conditions</p>
+                    </div>
+
+                    <div class="recommendations-container" id="recommendationsContainer">
+                        <!-- Recommendations will be populated here -->
+                    </div>
+                </div>
+
+                <!-- Benefits Information -->
+                <div class="rotation-section">
+                    <div class="section-header">
+                        <h2>Crop Rotation Benefits</h2>
+                        <p>Understanding the advantages of proper crop rotation</p>
+                    </div>
+
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3>Soil Health</h3>
+                            <p>Improves soil structure, increases organic matter, and maintains nutrient balance</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-bug"></i>
+                            </div>
+                            <h3>Pest Control</h3>
+                            <p>Breaks pest and disease cycles by disrupting their life patterns</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-seedling"></i>
+                            </div>
+                            <h3>Nitrogen Fixation</h3>
+                            <p>Legumes fix atmospheric nitrogen, reducing fertilizer needs</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Yield Improvement</h3>
+                            <p>Optimizes crop performance and increases overall farm productivity</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Transaction Modal -->
+    <div id="transactionModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="transactionModalTitle">Add Transaction</h3>
+                <button class="close-btn" onclick="closeTransactionModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="transactionForm" class="modal-form">
+                <div class="form-group">
+                    <label for="transactionDate">Date</label>
+                    <input type="date" id="transactionDate" required>
+                </div>
+                <div class="form-group">
+                    <label for="transactionDescription">Description</label>
+                    <input type="text" id="transactionDescription" required>
+                </div>
+                <div class="form-group">
+                    <label for="transactionCategory">Category</label>
+                    <select id="transactionCategory" required>
+                        <option value="">Select category</option>
+                        <option value="seeds">Seeds & Planting</option>
+                        <option value="fertilizers">Fertilizers</option>
+                        <option value="labor">Labor</option>
+                        <option value="equipment">Equipment</option>
+                        <option value="crop-sales">Crop Sales</option>
+                        <option value="livestock-sales">Livestock Sales</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="transactionType">Type</label>
+                    <select id="transactionType" required>
+                        <option value="">Select type</option>
+                        <option value="income">Income</option>
+                        <option value="expense">Expense</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="transactionAmount">Amount (₦)</label>
+                    <input type="number" id="transactionAmount" step="0.01" min="0" required>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn-secondary" onclick="closeTransactionModal()">Cancel</button>
+                    <button type="submit" class="btn-primary">Save Transaction</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
